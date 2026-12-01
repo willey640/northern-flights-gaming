@@ -17,7 +17,6 @@
   overflow: hidden;
 }
 .trading-face + .trading-face { margin-top: 1rem; }
-.trading-face[hidden] + .trading-face { margin-top: 0; }
 .trading-original, .willie-portrait { display: block; width: 100%; height: 100%; object-fit: cover; }
 .willie-front {
   position: relative;
@@ -96,4 +95,27 @@
 }
 @media (max-width: 19rem) {
   .willie-back { min-height: fit-content; }
+}
+
+/* Keep both faces in the same slot while the card rotates. */
+.trading-faces.is-interactive {
+  display: grid;
+  transform: perspective(1000px) rotateY(0deg);
+  transform-style: preserve-3d;
+  transition: transform .55s ease-in-out;
+  cursor: pointer;
+}
+.trading-faces.is-interactive.is-flipped {
+  transform: perspective(1000px) rotateY(180deg);
+}
+.trading-faces.is-interactive > .trading-face {
+  grid-area: 1 / 1;
+  margin: 0;
+  backface-visibility: hidden;
+}
+.trading-faces.is-interactive > [data-face="back"] {
+  transform: rotateY(180deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  .trading-faces.is-interactive { transition: none; }
 }

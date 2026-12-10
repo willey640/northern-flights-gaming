@@ -1,0 +1,25 @@
+.recovery {
+  max-width: 38rem;
+  padding: 3rem 0;
+}
+
+.recovery h1 {
+  line-height: 1.2;
+}
+
+.recovery form:not([hidden]) {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.recovery input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.6rem;
+  font: inherit;
+}
+
+.recovery button {
+  min-height: 44px;
+  justify-self: start;
+}

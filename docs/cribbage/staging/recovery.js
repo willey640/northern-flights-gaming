@@ -2,6 +2,9 @@
 
 const recoveryParams = new URLSearchParams(location.hash.slice(1));
 if (location.hash || location.search) history.replaceState(null, "", location.pathname);
+window.addEventListener("hashchange", () => {
+  if (location.hash) location.reload();
+});
 
 const recoveryForm = document.querySelector("#recovery-form");
 if (recoveryForm) {
@@ -21,11 +24,12 @@ function startStagingRecovery(form, params) {
   let token = params.get("token_hash");
   if (params.getAll("token_hash").length !== 1 || params.getAll("type").length !== 1 ||
       params.get("type") !== "recovery" || !/^[a-zA-Z0-9_-]{20,128}$/.test(token ?? "")) {
-    if (params.size) result.textContent = requestNewLink;
+    if (params.toString()) result.textContent = requestNewLink;
     return;
   }
 
   let accessToken = "";
+  let pageClosed = false;
   form.hidden = false;
   result.textContent = "Choose a new password for your staging account.";
 
@@ -35,25 +39,38 @@ function startStagingRecovery(form, params) {
     form.reset();
     form.hidden = true;
   }
+  window.addEventListener("pagehide", () => {
+    pageClosed = true;
+    discardRecovery();
+  });
 
-  function authRequest(path, method, body) {
-    return fetch(authUrl + path, {
-      method,
-      headers: {
-        apikey: publishableKey,
-        "Content-Type": "application/json",
-        ...(accessToken ? { Authorization: "Bearer " + accessToken } : {}),
-      },
-      body: JSON.stringify(body),
-      cache: "no-store",
-      credentials: "omit",
-      redirect: "error",
-    });
+  async function authRequest(path, method, body) {
+    const controller = new AbortController();
+    const deadline = setTimeout(() => controller.abort(), 15000);
+    try {
+      const response = await fetch(authUrl + path, {
+        method,
+        headers: {
+          apikey: publishableKey,
+          "Content-Type": "application/json",
+          ...(accessToken ? { Authorization: "Bearer " + accessToken } : {}),
+        },
+        body: JSON.stringify(body),
+        signal: controller.signal,
+        cache: "no-store",
+        credentials: "omit",
+        referrerPolicy: "no-referrer",
+        redirect: "error",
+      });
+      return { status: response.status, ok: response.ok, data: await response.json().catch(() => null) };
+    } finally {
+      clearTimeout(deadline);
+    }
   }
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
-    if (submit.disabled) return;
+    if (submit.disabled || pageClosed) return;
     const nextPassword = password.value;
     if (nextPassword !== confirmation.value) {
       result.textContent = "The passwords do not match.";
@@ -70,6 +87,7 @@ function startStagingRecovery(form, params) {
     try {
       if (!accessToken) {
         const verified = await authRequest("/verify", "POST", { token_hash: token, type: "recovery" });
+        if (pageClosed) return;
         if (verified.status === 429) {
           result.textContent = "Too many attempts. Wait a moment and try again.";
           return;
@@ -80,8 +98,7 @@ function startStagingRecovery(form, params) {
           result.textContent = requestNewLink;
           return;
         }
-        const session = await verified.json();
-        accessToken = typeof session.access_token === "string" ? session.access_token : "";
+        accessToken = typeof verified.data?.access_token === "string" ? verified.data.access_token : "";
         token = "";
         if (!accessToken) {
           discardRecovery();
@@ -90,6 +107,7 @@ function startStagingRecovery(form, params) {
         }
       }
       const updated = await authRequest("/user", "PUT", { password: nextPassword });
+      if (pageClosed) return;
       if (updated.ok) {
         discardRecovery();
         result.textContent = "Password updated. Return to the staging build and sign in with your new password.";

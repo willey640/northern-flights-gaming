@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Verify your account and request permanent deletion.">
+<meta name="theme-color" content="#090e10">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://wzwuhjpzexognkimwpzw.supabase.co; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Delete your Cribbage of Chaos account | Northern Flights Gaming</title>
+<link rel="canonical" href="https://gaming.nfdg.ca/cribbage/delete-account.html">
+<link rel="icon" href="/assets/images/nfdg-logo.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script defer src="/assets/site.js"></script>
+<script defer src="delete-account.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap header-inner">
+<a class="brand" href="/"><img src="/assets/images/nfdg-logo.png" alt="Northern Flights Disc Golf logo"><span>NORTHERN FLIGHTS<span>GAMING</span></span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+<nav id="main-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/games/">Games</a><a href="/trading-cards/">Trading Cards</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
+</div></header>
+<main id="main"><div class="wrap page-heading"><div class="eyebrow">Cribbage of Chaos</div><h1>Delete your Cribbage of Chaos account</h1></div>
+<section class="section"><div class="wrap"><h2>Permanent account deletion</h2><p>This deletes your online account, profile and statistics and closes your multiplayer rooms. Opponents keep anonymized match summaries under “Deleted Player.” Your offline saves stay on your device. See the <a href="privacy.html">Privacy Policy</a> for how backups are handled.</p>
+<p>In version 2.1 or later, sign in and open <strong>Online Lobby → Account Settings</strong>. Enter your current password, type <strong>DELETE</strong>, and choose <strong>Delete Account</strong>. After deletion the game signs you out on that device. You can also use the form below with your confirmed account email.</p>
+<form id="delete-account" class="info-box"><p><label for="email">Account email</label><br><input type="email" id="email" required autocomplete="username" maxlength="254"></p>
+<p><label for="password">Current account password</label><br><input type="password" id="password" required autocomplete="current-password" maxlength="1024"></p>
+<p><label for="confirmation">Type DELETE to confirm</label><br><input id="confirmation" required pattern="DELETE" maxlength="6" autocomplete="off"></p>
+<button type="submit" class="button">Delete Account</button><p id="result" role="status" aria-live="polite"></p></form>
+<noscript><p>JavaScript is required for verification. You can also use Account Settings in the game. For help, open <a href="support.html">Support</a>.</p></noscript></div></section></main>
+<footer class="wrap"><div class="footer-top"><div><strong>NORTHERN FLIGHTS GAMING</strong><p>A gaming initiative of Northern Flights Disc Golf Inc. · Canada</p></div>
+<div class="footer-links"><a href="/cribbage/">Game</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="delete-account.html">Delete Account</a></div></div></footer>
+</body>
+</html>

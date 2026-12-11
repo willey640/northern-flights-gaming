@@ -119,3 +119,61 @@
 @media (prefers-reduced-motion: reduce) {
   .trading-faces.is-interactive { transition: none; }
 }
+
+/* Merchandise and seasonal promotion */
+.merch-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 64px);
+  padding: clamp(20px, 4vw, 48px);
+  background: #111b1c;
+  border: 1px solid #ffffff24;
+  border-radius: 8px;
+}
+
+.merch-promotion {
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  border-color: #eac16a55;
+  background: radial-gradient(ellipse at 85% 10%, #58311c55, transparent 65%), #111b1c;
+}
+
+.merch-copy h2 {
+  margin: 0;
+  font-size: clamp(28px, 4.5vw, 52px);
+  line-height: 1.08;
+  letter-spacing: -.035em;
+}
+
+.merch-copy p { color: #bdc7bf; }
+.merch-copy .merch-price {
+  margin: 18px 0 10px;
+  color: #eac16a;
+  font-weight: 800;
+  font-size: clamp(24px, 3vw, 34px);
+}
+
+.merch-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  color: #c3f45a;
+  font-size: 15px;
+}
+
+.merch-poster { display: block; border-radius: 6px; }
+.merch-poster img { width: 100%; height: auto; border-radius: inherit; }
+.merch-product { margin-bottom: 48px; }
+.merch-copy .merch-inquiry { font-size: 15px; }
+
+@media (min-width: 651px) and (max-width: 950px) {
+  .header-inner nav { flex-wrap: wrap; justify-content: flex-end; gap: 8px 16px; }
+  .header-inner .brand { flex-shrink: 0; }
+}
+
+@media (max-width: 700px) {
+  .merch-panel { grid-template-columns: minmax(0, 1fr); }
+}

@@ -29,6 +29,8 @@ Open http://127.0.0.1:4173. Rebuild and reload after changes. Ctrl+C stops the p
 
 ## Updating content
 
+The permanent merchandise page is at `/store/`. To remove the Christmas promotion from the homepage, set `christmasPromotionEnabled` to `false` in `data/merchandise.json`, run `node scripts/build.mjs`, and publish the source and generated changes together. The Store stays available.
+
 Edit `data/games.json` to add a game. Supply a unique slug, name, genre, status, image, tagline, description, platform description, features, and links array. Optional `screenshots` and `note` add detail. Build generates its page and both catalogues automatically. Never invent release status or store links.
 
 Add optimized artwork to `assets/images/`, then update the data file. Original source artwork stays in its game project. `scripts/prepare-assets.ps1` documents and reproduces the initial asset copies from this computer, using Windows System.Drawing. It does not edit originals. Existing project artwork and the official NFDG logo were used; a separate gaming badge was not located in the inspected local folders.

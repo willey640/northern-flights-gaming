@@ -169,11 +169,52 @@
 .merch-product { margin-bottom: 48px; }
 .merch-copy .merch-inquiry { font-size: 15px; }
 
-@media (min-width: 651px) and (max-width: 950px) {
+@media (min-width: 651px) and (max-width: 1050px) {
   .header-inner nav { flex-wrap: wrap; justify-content: flex-end; gap: 8px 16px; }
   .header-inner .brand { flex-shrink: 0; }
 }
 
 @media (max-width: 700px) {
   .merch-panel { grid-template-columns: minmax(0, 1fr); }
+}
+
+.entertainment-section {
+  padding-top: 12px;
+}
+
+.entertainment-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.entertainment-grid .entertainment-video {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(16px, 3vw, 28px);
+}
+
+.entertainment-grid .entertainment-video h2 {
+  flex: 1;
+  margin: 0 0 16px;
+  font-size: clamp(20px, 2.5vw, 28px);
+  letter-spacing: -.02em;
+}
+
+.entertainment-video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 5px;
+  background: #090e10;
+}
+
+.entertainment-video p {
+  margin: 12px 0 0;
+}
+
+@media (max-width: 700px) {
+  .entertainment-grid { grid-template-columns: minmax(0, 1fr); }
 }

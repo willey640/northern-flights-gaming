@@ -1,0 +1,103 @@
+{
+  "storeUrl": "https://nfdg-gaming.printify.me/",
+  "products": [
+    {
+      "id": "35979919",
+      "name": "Caboom of Chaos Champion Graphic T-Shirt",
+      "game": "caboom",
+      "category": "Apparel",
+      "description": "A graphic tee with fiery arcade artwork and a skull-emblem trophy.",
+      "image": "/assets/merch/35979919.jpg",
+      "imageAlt": "Caboom of Chaos shirt with a fiery trophy graphic",
+      "productUrl": "https://nfdg-gaming.printify.me/product/35979919",
+      "featured": true,
+      "new": false,
+      "published": true,
+      "order": 10
+    },
+    {
+      "id": "35979947",
+      "name": "C.O.C. Green Horned Heart Champion Hoodie",
+      "game": "northern-flights-gaming",
+      "category": "Apparel",
+      "description": "A Champion hoodie with a green heart and gold-horn graphic.",
+      "image": "/assets/merch/35979947.jpg",
+      "imageAlt": "Black Champion hoodie with a green heart and gold horns",
+      "productUrl": "https://nfdg-gaming.printify.me/product/35979947",
+      "featured": true,
+      "new": false,
+      "published": true,
+      "order": 20
+    },
+    {
+      "id": "35981077",
+      "name": "Boom Bros Gaming Ceramic Mug",
+      "game": "northern-flights-gaming",
+      "category": "Accessories",
+      "description": "A ceramic mug with comic-style Boom Bros artwork.",
+      "image": "/assets/merch/35981077.jpg",
+      "imageAlt": "White ceramic mug with a green character and comic-style Boom Bros lettering",
+      "productUrl": "https://nfdg-gaming.printify.me/product/35981077",
+      "featured": true,
+      "new": false,
+      "published": true,
+      "order": 30
+    },
+    {
+      "id": "35980894",
+      "name": "Northern Flights Disc Golf Long Sleeve Tee",
+      "game": "cribbage",
+      "category": "Apparel",
+      "description": "A long-sleeve tee featuring a playful Cribbage of Chaos design.",
+      "image": "/assets/merch/35980894.jpg",
+      "imageAlt": "Front view of the Northern Flights Cribbage of Chaos long-sleeve tee",
+      "productUrl": "https://nfdg-gaming.printify.me/product/35980894",
+      "featured": true,
+      "new": false,
+      "published": true,
+      "order": 40
+    },
+    {
+      "id": "35979836",
+      "name": "Caboom of Chaos Graphic T-Shirt",
+      "game": "caboom",
+      "category": "Apparel",
+      "description": "An arcade-inspired T-shirt with an explosive Caboom of Chaos graphic.",
+      "image": "/assets/merch/35979836.jpg",
+      "imageAlt": "Back view of the T-shirt with Caboom of Chaos explosion artwork",
+      "productUrl": "https://nfdg-gaming.printify.me/product/35979836",
+      "featured": false,
+      "new": false,
+      "published": true,
+      "order": 50
+    },
+    {
+      "id": "35980666",
+      "name": "Northern Flights Disc Golf T-Shirt",
+      "game": "northern-flights-gaming",
+      "category": "Apparel",
+      "description": "A disc golf T-shirt inspired by fairway rounds under the northern lights.",
+      "image": "/assets/merch/35980666.jpg",
+      "imageAlt": "Front view of the Northern Flights Disc Golf T-shirt",
+      "productUrl": "https://nfdg-gaming.printify.me/product/35980666",
+      "featured": false,
+      "new": false,
+      "published": true,
+      "order": 60
+    },
+    {
+      "id": "35980690",
+      "name": "Accent Coffee Mug (11, 15oz)",
+      "game": "cribbage",
+      "category": "Accessories",
+      "description": "An accented ceramic mug with Cribbage of Chaos artwork, available in two sizes.",
+      "image": "/assets/merch/35980690.jpg",
+      "imageAlt": "Ceramic mug with an orange rim and the Cribbage of Chaos logo",
+      "productUrl": "https://nfdg-gaming.printify.me/product/35980690",
+      "featured": false,
+      "new": false,
+      "published": true,
+      "order": 70
+    }
+  ]
+}

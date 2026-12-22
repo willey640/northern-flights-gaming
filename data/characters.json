@@ -1,0 +1,503 @@
+[
+  {
+    "slug": "willie",
+    "name": "Willie Gweedo",
+    "fullName": "William Chaos Gweedo",
+    "group": "Heroes",
+    "image": "willie-gweedo-card.jpg",
+    "gallery": [
+      "willie-sheet.jpg"
+    ],
+    "role": "Monster · Protagonist and mascot",
+    "summary": "Friendly, energetic and adventurous, with a big heart and an unpredictable disc golf game.",
+    "bio": "Willie is the green, horned mascot of Northern Flights and the disc-throwing hero of Chains of Chaos. He and Barlo appear together as disc golf commentators. He is passionate about friendship, the outdoors and exploring new places.",
+    "personality": "Friendly, positive, adventurous, loyal, fearless off the tee and restless on the green.",
+    "facts": [
+      "Formal name: William C. Gweedo; casual name: Willie Gweedo.",
+      "Lime-green fuzzy body, two golden-yellow horns, big teal-blue eyes and a wide friendly smile.",
+      "Signature black-and-green Northern Flights athletic outfit.",
+      "Trading card: high driving power, unpredictable shot selection and low putting patience.",
+      "Likes disc golf, friends, the outdoors and exploration; dislikes bullies, robots and Leon Futures.",
+      "Hockey artwork uses jersey number 11; goalie artwork also uses 01."
+    ],
+    "relationships": [
+      "barlo",
+      "leon"
+    ],
+    "appearances": [
+      "Chains of Chaos",
+      "DiscMon",
+      "Caboom of Chaos",
+      "Calamity of Chaos (development)",
+      "Contestant of Chaos (development)",
+      "Disc golf trading cards"
+    ],
+    "links": [
+      [
+        "Chains of Chaos",
+        "/chains/"
+      ],
+      [
+        "Trading cards",
+        "/trading-cards/"
+      ]
+    ]
+  },
+  {
+    "slug": "barlo",
+    "name": "Barlo",
+    "group": "Supporting",
+    "image": "characters/barlo.jpg",
+    "role": "Sasquatch · Disc golf commentator",
+    "summary": "A shaggy Sasquatch, familiar face and Willie’s disc golf commentary partner.",
+    "bio": "Barlo is a Sasquatch who shares the Northern Flights disc golf world with Willie. His appearances range from the fairway to the commentary desk and entertainment videos.",
+    "personality": "Earlier character concepts describe him as relaxed and somewhat grumpy; his fuller personality profile is still developing.",
+    "facts": [
+      "Shaggy auburn fur, broad frame and heavy brow.",
+      "Appears with Willie in commentary artwork.",
+      "Featured in Barlo Goes on Hot Ones."
+    ],
+    "relationships": [
+      "willie"
+    ],
+    "appearances": [
+      "Northern Flights commentary and entertainment"
+    ],
+    "links": [
+      [
+        "Entertainment",
+        "/entertainment/"
+      ]
+    ]
+  },
+  {
+    "slug": "leon",
+    "name": "Leon the Skunk",
+    "group": "Villains",
+    "image": "characters/leon.jpg",
+    "gallery": [
+      "leon-sheet.jpg"
+    ],
+    "role": "Founder of Leon Futures",
+    "summary": "An ambitious skunk and technology entrepreneur, with a dangerous vision of the future.",
+    "bio": "Leon runs Leon Futures, an umbrella corporation working in artificial intelligence, robotics and vehicles. His corporate slogan is Building Tomorrow Today. Jasper is his henchman, and Landon is his son. Earlier story concepts cast Leon’s technology as a major threat; the exact future storyline is still developing.",
+    "personality": "Ambitious, serious and controlling. He expects his employees to respect his authority.",
+    "facts": [
+      "Species: skunk.",
+      "Company: Leon Futures.",
+      "Slogan: Building Tomorrow Today.",
+      "Landon is his son; their relationship is strained.",
+      "Jasper works for Leon and knows better than to insult him to his face."
+    ],
+    "relationships": [
+      "jasper",
+      "landon",
+      "willie"
+    ],
+    "appearances": [
+      "Northern Flights character artwork and Leon Futures music concepts"
+    ]
+  },
+  {
+    "slug": "jasper",
+    "name": "Jasper the Hyena",
+    "group": "Villains",
+    "image": "characters/jasper.jpg",
+    "gallery": [
+      "jasper-turnaround.jpg",
+      "jasper-santa.jpg"
+    ],
+    "role": "Former yoga instructor · Leon’s henchman",
+    "summary": "A rude, sarcastic insult comedian who laughs harder when his jokes offend people—but knows not to mock his boss to his face.",
+    "bio": "Jasper was once a good-hearted yoga instructor seeking spirituality, mindfulness and inner peace. Repeated flatulence in his classes tested his patience until, by his account, a student machine-gun farted in his face. He snapped, quit teaching, and lost his filter. He became a sarcastic entertainer and now works as Leon’s henchman. He respects the hierarchy in front of Leon but will mock him behind his back.",
+    "personality": "Mean-spirited, mischievous, socially aware, irreverent and unapologetic. If someone takes offence at a joke, he finds it even funnier and doubles down. He is smart enough to know when not to push his luck.",
+    "facts": [
+      "Species: spotted hyena. First name Jasper; surname undecided.",
+      "Golden-orange spotted fur, shaggy mane, large ears, half-lidded eyes and a smug grin.",
+      "Signature design: burgundy velvet jacket, black outfit and gold pendant.",
+      "Former yoga instructor; his infamous yoga-class incident is the origin of his change in attitude.",
+      "Performs as a lounge singer and mall Santa in the irreverent Christmas song project.",
+      "Leon is his boss; he keeps his insults about Leon out of earshot.",
+      "Adult comedy character; his Christmas song contains explicit language."
+    ],
+    "relationships": [
+      "leon"
+    ],
+    "appearances": [
+      "All I Got for You for Christmas Is a Big Fuck You! (original explicit Christmas song and music video project)"
+    ],
+    "notes": "Specific game abilities and further career history have not been finalized."
+  },
+  {
+    "slug": "bogey-man",
+    "name": "Bogey Man",
+    "group": "Villains",
+    "image": "characters/bogey-man.jpg",
+    "role": "Burlap-covered adversary",
+    "summary": "An eerie burlap figure and a championship opponent in DiscMon.",
+    "bio": "The Bogey Man is a menacing, stitched burlap character in the Northern Flights universe. In DiscMon, he faces the Monster in the final championship level, where power discs help the player defeat him in multiple rounds.",
+    "personality": "Menacing and intimidating in boss appearances; broader personality and origin remain open.",
+    "facts": [
+      "Signature burlap body, hood, glowing eyes and unsettling grin.",
+      "DiscMon final boss is level 20 and uses a three-hit round mechanic.",
+      "His defeat animation collapses into a burlap pile.",
+      "Also appears in playable development rosters and Casino of Chaos imagery."
+    ],
+    "appearances": [
+      "DiscMon",
+      "Calamity of Chaos (development)",
+      "Contestant of Chaos (development)",
+      "Casino of Chaos (artwork)"
+    ],
+    "links": [
+      [
+        "DiscMon",
+        "/discmon/"
+      ]
+    ]
+  },
+  {
+    "slug": "greg",
+    "name": "Greg the Goose",
+    "group": "Supporting",
+    "image": "characters/greg.jpg",
+    "gallery": [
+      "greg-sheet.jpg"
+    ],
+    "role": "Canada goose · Recurring cast member",
+    "summary": "A familiar goose with plenty of attitude, appearing in games, comedy and travel artwork.",
+    "bio": "Greg is a Canada goose in the Northern Flights cast. His existing artwork includes podcast and streaming scenes, disc golf and adventures with Willie, as well as travel and meditation scenes in Asia.",
+    "personality": "Expressive and energetic in the existing artwork; a complete personality sheet remains open.",
+    "facts": [
+      "Canada goose with distinctive black-and-white head markings.",
+      "Northern Flights jersey is a recurring outfit.",
+      "Goose enemies and chase sequences feature in arcade and runner projects; not every goose enemy is necessarily Greg."
+    ],
+    "relationships": [
+      "willie"
+    ],
+    "appearances": [
+      "Contestant of Chaos (development)",
+      "Northern Flights character videos and travel artwork"
+    ]
+  },
+  {
+    "slug": "whisper",
+    "name": "Whisper",
+    "group": "Supporting",
+    "image": "characters/whisper.jpg",
+    "role": "Burlap scarecrow character",
+    "summary": "A small stitched, hooded figure in purple rags and a recognizable member of the playable cast.",
+    "bio": "Whisper is a recurring character whose existing artwork depicts a stitched scarecrow-like figure wearing purple rags. She has been included in the development rosters of the runner and game show projects.",
+    "facts": [
+      "Purple hooded stitched outfit.",
+      "Playable development character in Calamity of Chaos.",
+      "Also featured in Contestant of Chaos development."
+    ],
+    "appearances": [
+      "Calamity of Chaos (development)",
+      "Contestant of Chaos (development)"
+    ],
+    "notes": "Personality, origins and relationships are not yet documented."
+  },
+  {
+    "slug": "gloria",
+    "name": "Gloria",
+    "group": "Supporting",
+    "role": "Playable cast member",
+    "summary": "A playable character in the Northern Flights runner and game show projects.",
+    "bio": "Gloria appears in character selection and rigged animation development for Calamity of Chaos and in the Contestant of Chaos development roster.",
+    "facts": [
+      "Own character rig and animations; tail animation weights were repaired during development."
+    ],
+    "appearances": [
+      "Calamity of Chaos (development)",
+      "Contestant of Chaos (development)"
+    ],
+    "notes": "Portrait, personality and backstory are awaiting a verified reference."
+  },
+  {
+    "slug": "landon",
+    "name": "Landon Skunk",
+    "group": "Supporting",
+    "image": "characters/landon.jpg",
+    "role": "Finance show host · Leon’s son",
+    "summary": "Determined to build his own financial future instead of relying on his father.",
+    "bio": "Landon is Leon’s son. Leon is not a supportive father, so Landon has to earn and save his own money. He created and hosts Dollars and Scents, a Northern Flights finance show.",
+    "personality": "Independent and motivated to make his own way.",
+    "facts": [
+      "Species: skunk.",
+      "Creator and host of Dollars and Scents.",
+      "His finance-show artwork features a Northern Flights hoodie."
+    ],
+    "relationships": [
+      "leon"
+    ],
+    "appearances": [
+      "Dollars and Scents"
+    ]
+  },
+  {
+    "slug": "robot-jay",
+    "name": "Robot Jay (J)",
+    "group": "Supporting",
+    "image": "characters/robot-jay.jpg",
+    "role": "Robot character",
+    "summary": "A metallic humanoid robot developed as part of the Northern Flights cast.",
+    "bio": "Robot Jay, also referred to as J, appears in earlier character and news-desk concepts. Character designs show a metallic humanoid with glowing blue eyes.",
+    "facts": [
+      "Metallic humanoid design; blue eye variants appear in character-sheet artwork."
+    ],
+    "notes": "A serious news-anchor role is an earlier concept. Exact affiliation and story remain unconfirmed."
+  },
+  {
+    "slug": "bigfoot",
+    "name": "Bigfoot",
+    "group": "Supporting",
+    "image": "bigfoot-card-front.png",
+    "gallery": [
+      "bigfoot-sheet.jpg"
+    ],
+    "role": "Disc golf trading-card character",
+    "summary": "A forest recreational disc golfer known for powerful drives and a stealthy approach.",
+    "bio": "Bigfoot appears on an original Northern Flights trading card. His precise relationship to Barlo is not established, so the card’s information is retained separately.",
+    "facts": [
+      "Trading-card height: 7 ft 6 in; 10 years playing.",
+      "Trading-card average drive: 500 ft; putting accuracy: 62%; birdie rate: 28%.",
+      "Recreational player from the forest."
+    ],
+    "links": [
+      [
+        "Trading cards",
+        "/trading-cards/"
+      ]
+    ]
+  },
+  {
+    "slug": "spike",
+    "name": "Spike (Spikehog)",
+    "group": "Villains",
+    "image": "characters/spike.jpg",
+    "role": "Hedgehog enemy",
+    "summary": "A rolling, spiky obstacle in the Northern Flights arcade games.",
+    "bio": "Spike is the hedgehog introduced in DiscMon from level 11 onward. He patrols a rectangular path and becomes harmless while curled during Power Disc mode.",
+    "facts": [
+      "One Spike per DiscMon level from level 11.",
+      "Patrols a rectangular route and curls when the Power Disc is active.",
+      "Hedgehog enemy sprites also exist for Caboom of Chaos."
+    ],
+    "appearances": [
+      "DiscMon",
+      "Caboom of Chaos"
+    ],
+    "links": [
+      [
+        "DiscMon",
+        "/discmon/"
+      ],
+      [
+        "Caboom of Chaos",
+        "/caboom/"
+      ]
+    ]
+  },
+  {
+    "slug": "wolf-joe",
+    "name": "Wolf Joe",
+    "group": "Design archive",
+    "image": "characters/wolf-joe.jpg",
+    "role": "Wolf character",
+    "summary": "A wolf from the Northern Flights character artwork collection.",
+    "bio": "Existing character art shows a gray wolf in business-casual clothing.",
+    "notes": "Personality and backstory remain to be documented."
+  },
+  {
+    "slug": "fox",
+    "name": "Foxy Travis",
+    "group": "Design archive",
+    "image": "characters/fox.jpg",
+    "role": "Fox character",
+    "summary": "A fox appearing in Northern Flights artwork, including a cribbage scene with Willie.",
+    "bio": "The Fox artwork folder includes images labeled Foxy Travis and a fox cribbage scene.",
+    "notes": "Formal name, personality and full biography are awaiting confirmation."
+  },
+  {
+    "slug": "rollar-guy",
+    "name": "Rollar Guy",
+    "group": "Design archive",
+    "image": "characters/rollar-guy.jpg",
+    "role": "Armored character",
+    "summary": "A golden armored, armadillo-like character.",
+    "bio": "Rollar Guy has original character artwork and sprite assets, including a golden armored creature design.",
+    "notes": "Game role, powers and biography are not yet established."
+  },
+  {
+    "slug": "troll",
+    "name": "Good Luck Troll",
+    "group": "Design archive",
+    "image": "characters/troll.jpg",
+    "role": "Troll character",
+    "summary": "A colorful, green-haired troll in Northern Flights gear.",
+    "bio": "Existing artwork includes disc golf and festive scenes.",
+    "notes": "The character’s personal name and story are not established."
+  },
+  {
+    "slug": "filbert",
+    "name": "Filbert",
+    "group": "Design archive",
+    "image": "characters/filbert.jpg",
+    "role": "Squirrel character",
+    "summary": "A friendly-looking, expressive squirrel.",
+    "bio": "Filbert’s artwork includes whimsical squirrel designs and a festive variant.",
+    "notes": "Personality and biography remain open."
+  },
+  {
+    "slug": "flinty",
+    "name": "Flinty",
+    "group": "Design archive",
+    "image": "characters/flinty.jpg",
+    "role": "Explorer design",
+    "summary": "A cheerful explorer depiction in the character art collection.",
+    "bio": "Artwork shows a green-clad explorer with a hat and backpack.",
+    "notes": "Relationship to the original fictional cast and story are not finalized."
+  },
+  {
+    "slug": "miss-basket",
+    "name": "Miss Basket",
+    "group": "Design archive",
+    "image": "characters/miss-basket.jpg",
+    "role": "Living disc golf basket",
+    "summary": "An anthropomorphic disc golf basket with a red bow.",
+    "bio": "Existing images feature an expressive disc golf basket, singing and disc golf scenes.",
+    "notes": "Full personality and story remain open."
+  },
+  {
+    "slug": "bear",
+    "name": "Bear",
+    "group": "Design archive",
+    "image": "characters/bear.jpg",
+    "role": "Bear design",
+    "summary": "Teal bear character wearing Northern Flights clothing.",
+    "bio": "Original artwork includes a teal Northern Flights bear.",
+    "notes": "Personal name, role and personality are unconfirmed."
+  },
+  {
+    "slug": "ditch-chicken",
+    "name": "Ditch Chicken",
+    "group": "Design archive",
+    "image": "characters/ditch-chicken.jpg",
+    "role": "Bird character",
+    "summary": "A lively bird design associated with disc golf and racing artwork.",
+    "bio": "Original character artwork shows a spotted bird in Northern Flights sportswear and kart-racing concepts.",
+    "notes": "Personal name and biography are awaiting confirmation."
+  },
+  {
+    "slug": "ned",
+    "name": "Ned",
+    "group": "Design archive",
+    "image": "characters/ned.jpg",
+    "role": "Collectible character design",
+    "summary": "A named character featured in the collectible artwork collection.",
+    "bio": "Original concept artwork labels the character Ned.",
+    "notes": "Only the collectible design has been verified; biography is pending."
+  },
+  {
+    "slug": "pepper",
+    "name": "Pepper",
+    "group": "Design archive",
+    "image": "characters/pepper.jpg",
+    "role": "Pepper character design",
+    "summary": "A lively red pepper depicted with sunglasses and disc golf gear.",
+    "bio": "The Pepper artwork collection includes a stylized red pepper disc golfer.",
+    "notes": "Character story and personality have not been finalized."
+  },
+  {
+    "slug": "peter",
+    "name": "Peter",
+    "group": "Design archive",
+    "image": "characters/peter.jpg",
+    "role": "Collectible character design",
+    "summary": "A named character featured in Northern Flights collectible artwork.",
+    "bio": "Original character concept art labels the figure Peter.",
+    "notes": "Biography and relationship to the main cast are pending."
+  },
+  {
+    "slug": "temple-cat",
+    "name": "Temple Cat",
+    "group": "Design archive",
+    "image": "characters/temple-cat.jpg",
+    "role": "Cat monk design",
+    "summary": "A cat dressed in a saffron robe, depicted in meditation and temple scenes.",
+    "bio": "Northern Flights artwork includes a meditative cat monk in temple settings.",
+    "notes": "Personal name and canon story are open."
+  },
+  {
+    "slug": "weasel",
+    "name": "Coffee Weasel",
+    "group": "Design archive",
+    "image": "characters/weasel.jpg",
+    "role": "Coffee character design",
+    "summary": "A coffee-themed small animal design shown in collectible and barista artwork.",
+    "bio": "The Weasle artwork folder includes a Coffee Weasel collectible and a festive barista design.",
+    "notes": "Formal name, species details and story are unconfirmed."
+  },
+  {
+    "slug": "beaver",
+    "name": "Beaver",
+    "group": "Design archive",
+    "image": "characters/beaver.jpg",
+    "role": "Disc golf character design",
+    "summary": "A beaver developed in Northern Flights character-sheet artwork.",
+    "notes": "Name and backstory are awaiting confirmation."
+  },
+  {
+    "slug": "prairie-dog",
+    "name": "Prairie Dog",
+    "group": "Design archive",
+    "image": "characters/prairie-dog.jpg",
+    "role": "Disc golf character design",
+    "summary": "A prairie dog from the Northern Flights character design collection.",
+    "notes": "Name, biography and role are awaiting confirmation."
+  },
+  {
+    "slug": "raccoon",
+    "name": "Raccoon",
+    "group": "Design archive",
+    "image": "characters/raccoon.jpg",
+    "role": "Disc golf character design",
+    "summary": "A raccoon represented in Northern Flights character-sheet artwork.",
+    "notes": "Name, biography and relationship to the cast are open."
+  },
+  {
+    "slug": "berny",
+    "name": "Berny",
+    "group": "Design archive",
+    "role": "Referenced character",
+    "summary": "A name appearing in earlier Northern Flights racing and pinball concepts.",
+    "notes": "Portrait, identity and story require confirmation."
+  },
+  {
+    "slug": "harlo",
+    "name": "Harlo",
+    "group": "Design archive",
+    "role": "Earlier story concept",
+    "summary": "Proposed as Barlo’s competitive cousin in an earlier story concept.",
+    "notes": "Concept only; character design and canon status are not confirmed."
+  },
+  {
+    "slug": "myrtle",
+    "name": "Myrtle 'Myrt' Flanagan",
+    "group": "Design archive",
+    "role": "Earlier story concept",
+    "summary": "Proposed as a forest ranger turned landowner, unofficial coach and heckler.",
+    "notes": "Concept only; character design and canon status are not confirmed."
+  },
+  {
+    "slug": "ace",
+    "name": "Ace",
+    "group": "Design archive",
+    "role": "Earlier story concept",
+    "summary": "Proposed as a local teen camera operator and disc golf fan filming Willie and Barlo.",
+    "notes": "Concept only; character design and canon status are not confirmed."
+  }
+]

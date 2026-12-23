@@ -133,12 +133,15 @@
     "name": "Bogey Man",
     "group": "Villains",
     "image": "characters/bogey-man.jpg",
-    "role": "Burlap-covered adversary",
-    "summary": "An eerie burlap figure and a championship opponent in DiscMon.",
-    "bio": "The Bogey Man is a menacing, stitched burlap character in the Northern Flights universe. In DiscMon, he faces the Monster in the final championship level, where power discs help the player defeat him in multiple rounds.",
-    "personality": "Menacing and intimidating in boss appearances; broader personality and origin remain open.",
+    "role": "Living scarecrow · Self-proclaimed disc golf villain",
+    "summary": "A mischievous scarecrow from Saskatchewan and the final opponent in DiscMon.",
+    "bio": "The Bogey Man came to life in a Saskatchewan cornfield and befriended the local crows. When the farmer planned to replace him with metal scarecrows, he grew to resent machines. After a disc golf course opened on the farm, he started stealing discs. A crow explained what the baskets were for, and watching the players got him hooked. Worried that nobody would accept a living scarecrow, he declared himself a villain and tried to scare players off. The Northern Flights crew stuck around and welcomed him as a fellow disc golfer. In DiscMon, he faces the Monster in the final championship level, where power discs help the player defeat him in multiple rounds.",
+    "personality": "Mischievous, theatrical and competitive, he loves pranks, dramatic entrances and laughing at terrible throws. Deep down, he wants friends to play disc golf with.",
     "facts": [
       "Signature burlap body, hood, glowing eyes and unsettling grin.",
+      "His appearance grows darker and more frightening the longer he goes without playing disc golf.",
+      "He can communicate with crows.",
+      "Autumn is his favourite season. Once the harvest is over, he’s free from scarecrow duty.",
       "DiscMon final boss is level 20 and uses a three-hit round mechanic.",
       "His defeat animation collapses into a burlap pile.",
       "Also appears in playable development rosters and Casino of Chaos imagery."
@@ -202,11 +205,12 @@
   },
   {
     "slug": "gloria",
-    "name": "Gloria",
+    "name": "Gloria the Ditch Chicken",
     "group": "Supporting",
-    "role": "Playable cast member",
-    "summary": "A playable character in the Northern Flights runner and game show projects.",
-    "bio": "Gloria appears in character selection and rigged animation development for Calamity of Chaos and in the Contestant of Chaos development roster.",
+    "image": "characters/ditch-chicken.jpg",
+    "role": "Bird · Playable cast member",
+    "summary": "A lively spotted bird and playable character in the Northern Flights runner and game show projects.",
+    "bio": "Gloria appears in character selection and rigged animation development for Calamity of Chaos and in the Contestant of Chaos development roster. Her original artwork shows her in Northern Flights sportswear and includes disc golf and kart-racing concepts.",
     "facts": [
       "Own character rig and animations; tail animation weights were repaired during development."
     ],
@@ -214,7 +218,7 @@
       "Calamity of Chaos (development)",
       "Contestant of Chaos (development)"
     ],
-    "notes": "Portrait, personality and backstory are awaiting a verified reference."
+    "notes": "Personality and backstory are awaiting a verified reference."
   },
   {
     "slug": "landon",
@@ -239,12 +243,12 @@
   },
   {
     "slug": "robot-jay",
-    "name": "Robot Jay (J)",
+    "name": "01101010",
     "group": "Supporting",
     "image": "characters/robot-jay.jpg",
     "role": "Robot character",
-    "summary": "A metallic humanoid robot developed as part of the Northern Flights cast.",
-    "bio": "Robot Jay, also referred to as J, appears in earlier character and news-desk concepts. Character designs show a metallic humanoid with glowing blue eyes.",
+    "summary": "A metallic humanoid robot who also goes by lil j.",
+    "bio": "01101010 appears in earlier character and news-desk concepts. Character designs show a metallic humanoid with glowing blue eyes.",
     "facts": [
       "Metallic humanoid design; blue eye variants appear in character-sheet artwork."
     ],
@@ -303,7 +307,7 @@
   },
   {
     "slug": "wolf-joe",
-    "name": "Wolf Joe",
+    "name": "Berney Lazersit",
     "group": "Design archive",
     "image": "characters/wolf-joe.jpg",
     "role": "Wolf character",
@@ -352,16 +356,6 @@
     "notes": "Personality and biography remain open."
   },
   {
-    "slug": "flinty",
-    "name": "Flinty",
-    "group": "Design archive",
-    "image": "characters/flinty.jpg",
-    "role": "Explorer design",
-    "summary": "A cheerful explorer depiction in the character art collection.",
-    "bio": "Artwork shows a green-clad explorer with a hat and backpack.",
-    "notes": "Relationship to the original fictional cast and story are not finalized."
-  },
-  {
     "slug": "miss-basket",
     "name": "Miss Basket",
     "group": "Design archive",
@@ -380,16 +374,6 @@
     "summary": "Teal bear character wearing Northern Flights clothing.",
     "bio": "Original artwork includes a teal Northern Flights bear.",
     "notes": "Personal name, role and personality are unconfirmed."
-  },
-  {
-    "slug": "ditch-chicken",
-    "name": "Ditch Chicken",
-    "group": "Design archive",
-    "image": "characters/ditch-chicken.jpg",
-    "role": "Bird character",
-    "summary": "A lively bird design associated with disc golf and racing artwork.",
-    "bio": "Original character artwork shows a spotted bird in Northern Flights sportswear and kart-racing concepts.",
-    "notes": "Personal name and biography are awaiting confirmation."
   },
   {
     "slug": "ned",
@@ -467,37 +451,5 @@
     "role": "Disc golf character design",
     "summary": "A raccoon represented in Northern Flights character-sheet artwork.",
     "notes": "Name, biography and relationship to the cast are open."
-  },
-  {
-    "slug": "berny",
-    "name": "Berny",
-    "group": "Design archive",
-    "role": "Referenced character",
-    "summary": "A name appearing in earlier Northern Flights racing and pinball concepts.",
-    "notes": "Portrait, identity and story require confirmation."
-  },
-  {
-    "slug": "harlo",
-    "name": "Harlo",
-    "group": "Design archive",
-    "role": "Earlier story concept",
-    "summary": "Proposed as Barlo’s competitive cousin in an earlier story concept.",
-    "notes": "Concept only; character design and canon status are not confirmed."
-  },
-  {
-    "slug": "myrtle",
-    "name": "Myrtle 'Myrt' Flanagan",
-    "group": "Design archive",
-    "role": "Earlier story concept",
-    "summary": "Proposed as a forest ranger turned landowner, unofficial coach and heckler.",
-    "notes": "Concept only; character design and canon status are not confirmed."
-  },
-  {
-    "slug": "ace",
-    "name": "Ace",
-    "group": "Design archive",
-    "role": "Earlier story concept",
-    "summary": "Proposed as a local teen camera operator and disc golf fan filming Willie and Barlo.",
-    "notes": "Concept only; character design and canon status are not confirmed."
   }
 ]

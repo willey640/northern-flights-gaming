@@ -404,3 +404,23 @@
 @media(max-width:1050px){.character-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:750px){.character-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.character-profile-layout{grid-template-columns:1fr;gap:25px}.character-profile-layout .character-portrait{max-height:420px}.character-copy{padding:14px}.character-copy h2{font-size:20px}.character-filters>div{flex:1;min-width:100%}}
 @media(max-width:360px){.character-grid{grid-template-columns:1fr}}
+
+/* Cribbage of Chaos release and video guides */
+.crib-release{display:grid;grid-template-columns:4fr 5fr;gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(24px,3vw,40px);margin-bottom:36px;border:1px solid #c3f45a47;border-radius:8px;background:radial-gradient(ellipse at top left,#203624,transparent 74%),#101a1c;scroll-margin-top:24px}
+.crib-release h2{font-size:clamp(32px,3.2vw,46px);line-height:1.08;letter-spacing:-1.4px;text-wrap:balance;margin:12px 0 16px}
+.crib-release p{margin:0;color:#c2cec5;font-size:16px;line-height:1.55}
+.crib-release .actions,.crib-guides-head{display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px}
+.crib-guides-head{justify-content:space-between;margin-bottom:16px}
+.crib-guides-head h3{font-size:20px;line-height:1.3;margin:0;letter-spacing:-.5px}
+.crib-guides-head a,.crib-more{font-size:14px;font-weight:700;color:#c3f45a}
+.crib-videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.crib-videos a{display:block;text-decoration:none}
+.crib-video-cover{position:relative}
+.crib-video-cover img{width:100%;border-radius:6px;outline:1px solid #ffffff26}
+.crib-video-cover span{position:absolute;right:6px;bottom:6px;line-height:1.5;padding:0 6px;border-radius:3px;background:#000e;color:white;font-weight:700;font-size:12px}
+.crib-video-title{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:15px;font-weight:700;line-height:1.35}
+.crib-video-title svg{flex:none}
+.crib-videos a:hover img{outline-color:#c3f45a}
+.game-layout .crib-guides{margin:30px 0}
+@media(max-width:980px){.crib-release{grid-template-columns:1fr}.crib-release-copy{max-width:640px}.crib-release .actions{margin-top:18px}}
+@media(max-width:520px){.crib-release{padding:20px;gap:28px}.crib-videos{grid-template-columns:1fr}.crib-release .actions{gap:14px}.crib-release h2{font-size:30px}.crib-guides-head{gap:4px}.crib-release .button{text-align:center}}

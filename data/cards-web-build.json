@@ -1,0 +1,54 @@
+{
+  "sourceArchive": "Cards-of-Chaos-Web.zip",
+  "archiveSha256": "c6e89e0e0835bd5a802e851a7789faee58f2c422669df5c9638ccd19b704eede",
+  "url": "/games/cards/index.html",
+  "threads": false,
+  "pwa": false,
+  "files": [
+    {
+      "name": "index.apple-touch-icon.png",
+      "bytes": 62973,
+      "sha256": "1a67d4da1f81c3269d44e51b9e6689b343c3edc790655eb104c74c70790d36f2"
+    },
+    {
+      "name": "index.audio.position.worklet.js",
+      "bytes": 2968,
+      "sha256": "9563a71ccf01e408b2ca37f5a0c9945a49f03c24971c3c7b88bc0c8f047a74a9"
+    },
+    {
+      "name": "index.audio.worklet.js",
+      "bytes": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    {
+      "name": "index.html",
+      "bytes": 5446,
+      "sha256": "456eedc5439db330a0ab48763d5a5fcd7faf71b0161facbb95695412365abc23"
+    },
+    {
+      "name": "index.icon.png",
+      "bytes": 2182934,
+      "sha256": "9913c878a49722b52a2db8c8bd2954c740e5f669f80d255ba1ddcff6ef72a995"
+    },
+    {
+      "name": "index.js",
+      "bytes": 282807,
+      "sha256": "c430d0e8fbfdbb756b1809ef7b5bb5a3131325ed100bd23c8ff9f353129bbd16"
+    },
+    {
+      "name": "index.pck",
+      "bytes": 20523860,
+      "sha256": "a0cbd2863b9008105822e3f12f15e0e4837a549321266dbf8a849b1ec315d03a"
+    },
+    {
+      "name": "index.png",
+      "bytes": 1715511,
+      "sha256": "72298ca197717cbff9ad941097e17f922ea55521e1539d21a802cd30c1dfa090"
+    },
+    {
+      "name": "index.wasm",
+      "bytes": 32012415,
+      "sha256": "ff9a6dd128625680e56144c68144397c3ae8118f7b4af23ade85e5adee4446e0"
+    }
+  ]
+}

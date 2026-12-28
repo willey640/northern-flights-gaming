@@ -69,5 +69,30 @@
       }
     ],
     "note": "Simulated casino games with play credits only. No real-money bets or cash prizes. Refreshing the game starts a new session."
+  },
+  {
+    "slug": "cards",
+    "name": "Cards of Chaos",
+    "genre": "Solitaire & strategy",
+    "status": "Play in browser",
+    "image": "cards.png",
+    "browserPreview": "cards-pyramid.png",
+    "tagline": "Play solo or join Willie, Barlo and Stitch at the table.",
+    "description": "Pick from 17 card games. Clear the pyramid with Barlo, challenge Willie to Gin Rummy, or team up with Barlo to take on Willie and Stitch in Spades.",
+    "platform": "Play in your browser against computer opponents or on your own. Turn your phone sideways for a wider view of the table.",
+    "features": [
+      "Play Klondike, FreeCell, Spider, Clock, TriPeaks, Golf, Pyramid or Willie’s Pairs on your own",
+      "Choose one, two or four suits in Spider and draw one or three cards in Klondike",
+      "Go head-to-head with Willie in Six-Card Golf, Rummy or Gin Rummy",
+      "Join a four-player table for Prism Rush, Crazy Eights, Hearts, Canasta, Spades or Bridge",
+      "Check the rules at any table and adjust how fast the computer plays"
+    ],
+    "links": [
+      {
+        "label": "Play Cards of Chaos",
+        "url": "/games/cards/index.html"
+      }
+    ],
+    "note": "Use Games to switch tables and return to a hand. Refreshing or closing the page ends your deals and matches."
   }
 ]

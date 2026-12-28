@@ -3,3 +3,4 @@ docs/games/caboom/** -text -whitespace
 docs/games/chains/** -text -whitespace
 docs/games/cribbage/** -text -whitespace
 docs/games/casino/** -text -whitespace
+docs/games/cards/** -text -whitespace

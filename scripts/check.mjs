@@ -5,8 +5,9 @@ const root=path.resolve('docs');
 let count=0;
 const failures=[];
 const gameEntry=path.join(root,'games/caboom/index.html');
+const casino=JSON.parse(fs.readFileSync('data/casino-web-build.json','utf8'));
 const migratedBuilds=JSON.parse(fs.readFileSync('data/website-game-migrations.json','utf8'));
-const gameEntries=new Set([gameEntry,...migratedBuilds.map(build=>path.join(root,build.url))]);
+const gameEntries=new Set([gameEntry,path.join(root,casino.url),...migratedBuilds.map(build=>path.join(root,build.url))]);
 function walk(dir){
   for(const entry of fs.readdirSync(dir,{withFileTypes:true})){
     const file=path.join(dir,entry.name);
@@ -31,7 +32,7 @@ function walk(dir){
 walk(root);
 if(fs.readFileSync(path.join(root,'CNAME'),'utf8').trim()!=='gaming.nfdg.ca')failures.push('Unexpected CNAME');
 const release=JSON.parse(fs.readFileSync('data/caboom-web-build.json','utf8'));
-const allBuilds=[release,...migratedBuilds];
+const allBuilds=[release,casino,...migratedBuilds];
 for(const build of allBuilds)for(const item of build.files){
   const file=path.join(root,path.dirname(build.url),item.name);
   if(!fs.existsSync(file)){failures.push(`Missing game export file: ${item.name}`);continue;}
@@ -39,6 +40,7 @@ for(const build of allBuilds)for(const item of build.files){
   const hash=crypto.createHash('sha256').update(bytes).digest('hex');
   if(bytes.length!==item.bytes||hash!==item.sha256)failures.push(`Game export differs from its recorded source: ${item.name}`);
 }
+if(!fs.readFileSync(path.join(root,'casino/index.html'),'utf8').includes('href="'+casino.url+'"'))failures.push('Casino Play link missing');
 const gameHtml=fs.readFileSync(gameEntry,'utf8');
 if(!gameHtml.includes('const GODOT_THREADS_ENABLED = false;'))failures.push('Game export unexpectedly needs threads');
 const wasm=fs.readFileSync(path.join(root,'games/caboom/index.wasm'));

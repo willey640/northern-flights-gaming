@@ -45,5 +45,29 @@
         }
       ]
     }
+  },
+  {
+    "slug": "casino",
+    "name": "Casino of Chaos",
+    "genre": "Casino games",
+    "status": "Play in browser",
+    "image": "casino.png",
+    "browserPreview": "casino-roulette.png",
+    "tagline": "Eight games. One stack of play credits.",
+    "description": "Join Willie and Barlo at the tables with 1,000 play credits. Try a hand of Let It Ride, cover a corner on the roulette wheel, or switch tables and take your balance with you.",
+    "platform": "Play in your browser. On phones, turn your screen sideways to see the whole table.",
+    "features": [
+      "Blackjack, Baccarat, Video Poker and Let It Ride",
+      "Single-zero Roulette with split bets, corners and multiple bets per spin",
+      "Craps, Classic Slots and Neon Slots",
+      "Choose a card back in the lobby"
+    ],
+    "links": [
+      {
+        "label": "Play Casino of Chaos",
+        "url": "/games/casino/index.html"
+      }
+    ],
+    "note": "Simulated casino games with play credits only. No real-money bets or cash prizes. Refreshing the game starts a new session."
   }
 ]

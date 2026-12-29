@@ -1,0 +1,59 @@
+{
+  "sourceArchive": "Carnage-of-Chaos-HTML5.zip",
+  "archiveSha256": "197a4d2a473a4baecbe6893d9beedb35941f109890f4df9b48379eed879613d9",
+  "url": "/games/carnage/index.html",
+  "threads": false,
+  "pwa": false,
+  "files": [
+    {
+      "name": "index.apple-touch-icon.png",
+      "bytes": 72396,
+      "sha256": "37698d2f487934f5c446e30cac4ce16c2d8ee7ef7846755f49f2a01e366db014"
+    },
+    {
+      "name": "index.audio.position.worklet.js",
+      "bytes": 2968,
+      "sha256": "9563a71ccf01e408b2ca37f5a0c9945a49f03c24971c3c7b88bc0c8f047a74a9"
+    },
+    {
+      "name": "index.audio.worklet.js",
+      "bytes": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    {
+      "name": "index.html",
+      "bytes": 5972,
+      "sha256": "4a6ad8ca6149cefc79402ba41e4e7c2fcc15a7fb9c20e0eebb43d64d853d6467"
+    },
+    {
+      "name": "index.icon.png",
+      "bytes": 499888,
+      "sha256": "6e26705aeed363fa13f223ce02be65e7a937be05a2de7fcb92f06bb76045988b"
+    },
+    {
+      "name": "index.js",
+      "bytes": 282807,
+      "sha256": "c430d0e8fbfdbb756b1809ef7b5bb5a3131325ed100bd23c8ff9f353129bbd16"
+    },
+    {
+      "name": "index.pck",
+      "bytes": 33793200,
+      "sha256": "60a2aee6f6801cf94201e8956db142892e21e669d48604f92d8482496a9d4468"
+    },
+    {
+      "name": "index.png",
+      "bytes": 21443,
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+    },
+    {
+      "name": "index.wasm",
+      "bytes": 32012415,
+      "sha256": "ff9a6dd128625680e56144c68144397c3ae8118f7b4af23ade85e5adee4446e0"
+    },
+    {
+      "name": "notices.txt",
+      "bytes": 88238,
+      "sha256": "a3c05140ecc54013a760f591391f4b9652a9c00b07e4d3bee069364eaff25397"
+    }
+  ]
+}

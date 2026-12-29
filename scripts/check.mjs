@@ -6,9 +6,10 @@ let count=0;
 const failures=[];
 const gameEntry=path.join(root,'games/caboom/index.html');
 const cards=JSON.parse(fs.readFileSync('data/cards-web-build.json','utf8'));
+const carnage=JSON.parse(fs.readFileSync('data/carnage-web-build.json','utf8'));
 const casino=JSON.parse(fs.readFileSync('data/casino-web-build.json','utf8'));
 const migratedBuilds=JSON.parse(fs.readFileSync('data/website-game-migrations.json','utf8'));
-const gameEntries=new Set([gameEntry,path.join(root,casino.url),path.join(root,cards.url),...migratedBuilds.map(build=>path.join(root,build.url))]);
+const gameEntries=new Set([gameEntry,path.join(root,casino.url),path.join(root,cards.url),path.join(root,carnage.url),...migratedBuilds.map(build=>path.join(root,build.url))]);
 function walk(dir){
   for(const entry of fs.readdirSync(dir,{withFileTypes:true})){
     const file=path.join(dir,entry.name);
@@ -33,7 +34,7 @@ function walk(dir){
 walk(root);
 if(fs.readFileSync(path.join(root,'CNAME'),'utf8').trim()!=='gaming.nfdg.ca')failures.push('Unexpected CNAME');
 const release=JSON.parse(fs.readFileSync('data/caboom-web-build.json','utf8'));
-const allBuilds=[release,casino,cards,...migratedBuilds];
+const allBuilds=[release,casino,cards,carnage,...migratedBuilds];
 for(const build of allBuilds)for(const item of build.files){
   const file=path.join(root,path.dirname(build.url),item.name);
   if(!fs.existsSync(file)){failures.push(`Missing game export file: ${item.name}`);continue;}
@@ -43,6 +44,10 @@ for(const build of allBuilds)for(const item of build.files){
 }
 if(!fs.readFileSync(path.join(root,'casino/index.html'),'utf8').includes('href="'+casino.url+'"'))failures.push('Casino Play link missing');
 if(!fs.readFileSync(path.join(root,'cards/index.html'),'utf8').includes('href="'+cards.url+'"'))failures.push('Cards Play link missing');
+const carnagePage=fs.readFileSync(path.join(root,'carnage/index.html'),'utf8');
+for (const link of [carnage.url,'https://northernflightsdiscgolf.itch.io/carnage-of-chaos']) {
+  if(!carnagePage.includes('href="'+link+'"'))failures.push('Missing Carnage of Chaos link '+link);
+}
 const gameHtml=fs.readFileSync(gameEntry,'utf8');
 if(!gameHtml.includes('const GODOT_THREADS_ENABLED = false;'))failures.push('Game export unexpectedly needs threads');
 const wasm=fs.readFileSync(path.join(root,'games/caboom/index.wasm'));
